@@ -1,6 +1,6 @@
 // Replace with your official WhatsApp number: country code + number, digits only.
 // Example format: 919876543210
-const WAPPNEXA_WHATSAPP = "91XXXXXXXXXX";
+const WAPPNEXA_WHATSAPP = "917387782790";
 
 const menu = document.querySelector(".menu");
 const links = document.querySelector(".links");
